@@ -40,7 +40,7 @@
         text-align: center;
       }
       .label {
-        color: var(--deerns-loader-text-color, #0077C8);
+        color: var(--deerns-loader-text-color, #003087);
         font-weight: 500;
         letter-spacing: .15px;
         overflow-wrap: anywhere;
@@ -51,7 +51,7 @@
         width: var(--deerns-loader-size, 72px);
         aspect-ratio: 72 / 104;
         overflow: hidden;
-        color: var(--deerns-loader-color, #00b2e3);
+        color: var(--deerns-loader-color, #0077C8);
         background: color-mix(in srgb, currentColor 19.6078%, transparent);
         /* De oorspronkelijke logovorm; de golven beginnen bij de linkerpunt. */
         mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 29.1772 42'%3E%3Cpath d='M20.6318 .5L0 21L20.6318 41.5C25.9103 36.2552 29.1772 29.005 29.1772 21C29.1772 12.995 25.9103 5.7448 20.6318 .5Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
