@@ -40,7 +40,7 @@
         text-align: center;
       }
       .label {
-        color: var(--deerns-loader-text-color, #003087);
+        color: var(--deerns-loader-text-color, #0077C8);
         font-weight: 500;
         letter-spacing: .15px;
         overflow-wrap: anywhere;
